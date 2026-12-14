@@ -40,7 +40,7 @@ Note what is *not* there: ten questions, ten listicles, invented statistics, or 
 No dependencies. Python 3.9+ and your own API key (any OpenAI-compatible endpoint).
 
 ```bash
-git clone https://github.com/molyaigc/titleforge.git
+git clone https://github.com/yunkuaichuang/titleforge.git
 ```
 
 ```bash
@@ -99,9 +99,9 @@ Full write-up: [docs/method.md](docs/method.md). Prompt templates: [prompts/](pr
 
 ## More creator tools
 
-- [titleforge](https://github.com/molyaigc/titleforge) — angle-first headline generator (this repo)
-- [de-ai-tone](https://github.com/molyaigc/de-ai-tone) — rewrite AI drafts into natural human voice, meaning preserved
-- [benchmark-teardown](https://github.com/molyaigc/benchmark-teardown) — teardown viral posts and accounts into reusable structure
+- [titleforge](https://github.com/yunkuaichuang/titleforge) — angle-first headline generator (this repo)
+- [de-ai-tone](https://github.com/yunkuaichuang/de-ai-tone) — rewrite AI drafts into natural human voice, meaning preserved
+- [benchmark-teardown](https://github.com/yunkuaichuang/benchmark-teardown) — teardown viral posts and accounts into reusable structure
 
 ## Hosted version
 
@@ -131,6 +131,6 @@ python3 cli.py "家庭记账" --offline
 
 方法要点：角度先于措辞；一条标题一个角度；问句最多一条；具体胜过噱头；不编造数据与结果；写清与读者的利害关系；最后按清晰度、好奇心、可信度、平台适配四项打分再选。完整方法见 [docs/method.md](docs/method.md)，可直接给 Agent 加载的技能说明见 [SKILL.md](SKILL.md)，示例见 [examples/](examples/)。
 
-姊妹项目：[de-ai-tone](https://github.com/molyaigc/de-ai-tone)（去 AI 味）、[benchmark-teardown](https://github.com/molyaigc/benchmark-teardown)（对标拆解）。
+姊妹项目：[de-ai-tone](https://github.com/yunkuaichuang/de-ai-tone)（去 AI 味）、[benchmark-teardown](https://github.com/yunkuaichuang/benchmark-teardown)（对标拆解）。
 
 想在完整创作工作台里使用——话题、角度、稿件、复盘一条流水线，账号与历史统一管理——可访问托管版：[yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=titleforge)。许可证：[MIT](LICENSE)。
